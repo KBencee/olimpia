@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OlimpiaGUI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+be5f3015172721d8d00612f5a8df0acac50a4878")]
 [assembly: System.Reflection.AssemblyProductAttribute("OlimpiaGUI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OlimpiaGUI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

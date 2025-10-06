@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\kiss.bence\\source\\repos\\OlimpiaGUI\\OlimpiaGUI\\OlimpiaGUI.csproj": {}
+    "C:\\Users\\kiss.bence\\Documents\\asztali\\olimpia\\OlimpiaGUI\\OlimpiaGUI.csproj": {}
   },
   "projects": {
-    "C:\\Users\\kiss.bence\\source\\repos\\OlimpiaGUI\\OlimpiaGUI\\OlimpiaGUI.csproj": {
+    "C:\\Users\\kiss.bence\\Documents\\asztali\\olimpia\\OlimpiaGUI\\OlimpiaGUI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\kiss.bence\\source\\repos\\OlimpiaGUI\\OlimpiaGUI\\OlimpiaGUI.csproj",
+        "projectUniqueName": "C:\\Users\\kiss.bence\\Documents\\asztali\\olimpia\\OlimpiaGUI\\OlimpiaGUI.csproj",
         "projectName": "OlimpiaGUI",
-        "projectPath": "C:\\Users\\kiss.bence\\source\\repos\\OlimpiaGUI\\OlimpiaGUI\\OlimpiaGUI.csproj",
+        "projectPath": "C:\\Users\\kiss.bence\\Documents\\asztali\\olimpia\\OlimpiaGUI\\OlimpiaGUI.csproj",
         "packagesPath": "C:\\Users\\kiss.bence\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\kiss.bence\\source\\repos\\OlimpiaGUI\\OlimpiaGUI\\obj\\",
+        "outputPath": "C:\\Users\\kiss.bence\\Documents\\asztali\\olimpia\\OlimpiaGUI\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "h+mr9yY+Ib0=",
+  "dgSpecHash": "jAAydtSUfVQ=",
   "success": true,
-  "projectFilePath": "C:\\Users\\kiss.bence\\source\\repos\\OlimpiaGUI\\OlimpiaGUI\\OlimpiaGUI.csproj",
+  "projectFilePath": "C:\\Users\\kiss.bence\\Documents\\asztali\\olimpia\\OlimpiaGUI\\OlimpiaGUI.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\kiss.bence\\.nuget\\packages\\microsoft.data.sqlite\\9.0.9\\microsoft.data.sqlite.9.0.9.nupkg.sha512",
     "C:\\Users\\kiss.bence\\.nuget\\packages\\microsoft.data.sqlite.core\\9.0.9\\microsoft.data.sqlite.core.9.0.9.nupkg.sha512",

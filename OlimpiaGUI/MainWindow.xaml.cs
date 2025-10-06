@@ -71,5 +71,22 @@ namespace OlimpiaGUI
             }
             resultTable.ItemsSource = dataList;
         }
+
+        private void restoreBtn_Click(object sender, RoutedEventArgs e)
+        {
+            resultTable.ItemsSource = dataList;
+        }
+
+        private void showHun_Click(object sender, RoutedEventArgs e)
+        {
+            //összes versenyzők száma
+            var versenyzok = dataList.Count;
+            //összes magyar versenyzők száma
+            var magyarVersenyzok = dataList.Where(v => v.Orszag == "HUN").Count();
+            //magyar versenyzők aránya
+            var arany = (double)magyarVersenyzok / versenyzok * 100;
+            MessageBox.Show($"Összes versenyzők száma: {versenyzok}\n Összes magyar versenyzők száma: {magyarVersenyzok}\n Magyar versenyzők aránya: {arany.ToString("0.00")} %");
+            resultTable.ItemsSource = dataList.Where(v => v.Orszag == "HUN").ToList();
+        }
     }
 }
